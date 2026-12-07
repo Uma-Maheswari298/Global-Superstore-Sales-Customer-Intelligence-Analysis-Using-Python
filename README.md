@@ -24,5 +24,5 @@ identify opportunities for improving shipping efficiency.
 return rates.
 
 # **Tools & Technologies**
- Python – Data Cleaning, Data Preparation, Feature Engineering, EDA 
- Power BI – Data  Modelling, KPI Calculation, Visualization, Dashboard Development 
+ - Python – Data Cleaning, Data Preparation, Feature Engineering, EDA 
+ - Power BI – Data  Modelling, KPI Calculation, Visualization, Dashboard Development 
