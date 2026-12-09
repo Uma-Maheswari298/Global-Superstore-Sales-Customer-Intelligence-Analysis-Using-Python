@@ -56,8 +56,8 @@ return rates.
  <img width="500" height="387" alt="image" src="https://github.com/user-attachments/assets/a958614f-96ac-4901-b002-c55172a7c123" />
  <img width="566" height="383" alt="image" src="https://github.com/user-attachments/assets/5287f4e2-5122-4d66-a256-e6015bb07cd9" />
  # **Analysis and Visualizations**
-  **Sales & Revenue Analysis:** To analyze overall sales and revenue trends across different years, months, regions, and product             categories.
-  **Regional Performance Analysis:** To evaluate sales and profit performance across different regions, country, and markets to identify     business growth opportunities.
+  - **Sales & Revenue Analysis:** To analyze overall sales and revenue trends across different years, months, regions, and product             categories.
+  - **Regional Performance Analysis:** To evaluate sales and profit performance across different regions, country, and markets to              identify business growth opportunities.
 
 
 
