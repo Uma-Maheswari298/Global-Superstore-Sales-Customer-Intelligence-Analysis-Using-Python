@@ -167,7 +167,7 @@ return rates.
 - **Return Analysis:** To analyze returned orders and identify products, categories, and regions with higher return rates.
 <img width="1003" height="563" alt="image" src="https://github.com/user-attachments/assets/72d010e1-5c35-4836-a279-5955d416fc23" />
 
-- **Descriptive Analysis:
+- **Descriptive Analysis:**
   - The company processed approximately 26K orders.
   - Total sales reached 12.64M.
   - The average shipping duration was 3.97 days.
