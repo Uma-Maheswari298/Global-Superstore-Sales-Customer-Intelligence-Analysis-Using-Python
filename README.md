@@ -58,6 +58,7 @@ return rates.
  <img width="566" height="383" alt="image" src="https://github.com/user-attachments/assets/5287f4e2-5122-4d66-a256-e6015bb07cd9" />
  
  # **Analysis and Visualizations**
+ # **Dashboard 1**
   - **Sales & Revenue Analysis:** To analyze overall sales and revenue trends across different years, months, regions, and product             categories.
   - **Regional Performance Analysis:** To evaluate sales and profit performance across different regions, country, and markets to              identify business growth opportunities.
   <img width="902" height="504" alt="image" src="https://github.com/user-attachments/assets/0842f983-e557-4f38-a86e-7df7dc5b05b7" />
@@ -88,41 +89,43 @@ return rates.
      - 	Improve Profitability: Monitor product pricing, discount levels, and operational expenses to improve the overall profit margin.
      - 	Optimize Inventory: Use historical monthly sales trends to plan inventory levels and avoid overstocking or stock shortages.
      - 	Improve Sales Strategy: Develop different marketing strategies based on regional demand and product category performance.
-**Dashboard 2**
+  
+# **Dashboard 2**
 - **Profitability Analysis:** To identify the most profitable and loss-making products, sub-categories, and regions to improve business profitability.
 - **Discount Impact Analysis:** To analyze how discounts affect sales and profitability and identify whether higher dscounts lead to reduced profits.
 <img width="975" height="552" alt="image" src="https://github.com/user-attachments/assets/f9ae9902-ff99-4cb6-8e96-d9f84147810f" />
 
 - **Descriptive Analysis:**
-	- The company generated a total profit of 1.47M.
-	- The overall profit margin is 11.61%.
-	- The average discount offered is 14.29%.
-	- A total of 7,671 orders resulted in losses.
- - Copiers is the most profitable sub-category, generating approximately 0.25M in profit.
- -	Phones and Bookcases are the next leading profit-generating sub-categories.
- -	The top five profitable products contribute approximately 91,945.60 in total profit.
- -	The bottom five loss-making products generate a combined loss of approximately 25,406.87.
+  - The company generated a total profit of 1.47M.
+  - The overall profit margin is 11.61%.
+  - The average discount offered is 14.29%.
+  - A total of 7,671 orders resulted in losses.
+  - Copiers is the most profitable sub-category, generating approximately 0.25M in profit.
+  -	Phones and Bookcases are the next leading profit-generating sub-categories.
+  -	The top five profitable products contribute approximately 91,945.60 in total profit.
+  -	The bottom five loss-making products generate a combined loss of approximately 25,406.87.
 - **Diagnostic Analysis:**
-	- The Discount vs Profit scatter plot indicates that transactions with higher discount levels include several loss-making orders.
- - Excessive discounting may reduce profit margins, especially when the discount offered is not supported by sufficient sales volume.
- - The bottom five loss-making products show that some products generate sales but still result in negative profits.
- - Differences in regional and category-wise profit indicate that profitability is not consistent across all geographical areas.
-	- Comparing the top five profitable products with the bottom five loss-making products helps identify differences in product-level financial performance.
+  - The Discount vs Profit scatter plot indicates that transactions with higher discount levels include several loss-making orders.
+  - Excessive discounting may reduce profit margins, especially when the discount offered is not supported by sufficient sales volume.
+  - The bottom five loss-making products show that some products generate sales but still result in negative profits.
+  - Differences in regional and category-wise profit indicate that profitability is not consistent across all geographical areas.
+  - Comparing the top five profitable products with the bottom five loss-making products helps identify differences in product-level financial performance.
 - **Predictive Analysis:**
-	- Historical profit trends can be used to estimate future profitability.
-	- Products that consistently generate higher profits may continue to be important contributors to business revenue and profitability.
-	- Products with repeated negative profit performance may continue to create financial losses if their pricing and cost structures remain unchanged.
-	- Higher discount levels associated with negative-profit transactions indicate a need to monitor future discount strategies.
-	- Historical regional and sub-category profitability can help estimate future business performance across different markets.
+  - Historical profit trends can be used to estimate future profitability.
+  - Products that consistently generate higher profits may continue to be important contributors to business revenue and profitability.
+  - Products with repeated negative profit performance may continue to create financial losses if their pricing and cost structures remain unchanged.
+  - Higher discount levels associated with negative-profit transactions indicate a need to monitor future discount strategies.
+  - Historical regional and sub-category profitability can help estimate future business performance across different markets.
 
 - **Prescriptive Analysis:**
-	- Optimize Discount Strategy: Review discount levels for products and orders that generate losses. Avoid offering excessive discounts without evaluating their impact on profit margins.
-	- Focus on Profitable Products: Maintain effective pricing and inventory strategies for high-profit products such as Copiers, Phones, and Bookcases.
- - Analyze Loss-Making Products: Investigate the bottom five loss-making products to identify whether product costs, pricing, discounts, or shipping expenses are contributing to negative profits.
-	- Reduce Loss-Making Orders: Analyze the 7,671 loss-making orders and identify the common factors responsible for negative profitability.
-	- Improve Regional Profitability: Compare profit performance across regions and categories and develop suitable pricing and sales strategies for weaker areas.
-	- Monitor Profit Margins: Regularly track profit margins across products and categories to ensure that increased sales are also generating sufficient profits.
-	- Review Pricing Strategies: Consider revising product prices or reducing unnecessary operational costs for products that consistently generate losses.
+  - Optimize Discount Strategy: Review discount levels for products and orders that generate losses. Avoid offering excessive 		    discounts without evaluating their impact on profit margins.
+  - Focus on Profitable Products: Maintain effective pricing and inventory strategies for high-profit products such as Copiers,    	    Phones, and Bookcases.
+  - Analyze Loss-Making Products: Investigate the bottom five loss-making products to identify whether product costs, pricing, 	   discounts, or shipping expenses are contributing to negative profits.
+  - Reduce Loss-Making Orders: Analyze the 7,671 loss-making orders and identify the common factors responsible for negative profitability.
+  - Improve Regional Profitability: Compare profit performance across regions and categories and develop suitable pricing and sales strategies for weaker areas.
+  - Monitor Profit Margins: Regularly track profit margins across products and categories to ensure that increased sales are also generating sufficient profits.
+  - Review Pricing Strategies: Consider revising product prices or reducing unnecessary operational costs for products that consistently generate losses.
+   
 # **Dashboard 3**
 - **Product Performance Analysis:** To identify top-performing and low-performing products based on sales, quantity, and profit.
 - **Customer Behaviour Analysis:** To understand customer purchasing patterns, identify high-value customers, and analyze customer contribution to overall sales.
@@ -145,9 +148,9 @@ return rates.
 	- Analyzing top customers based on sales, profit, and order count helps understand the contribution of high-value customers.
 - **Predictive Analysis:**
 	- Historical customer purchasing patterns can be used to estimate the likelihood of future repeat purchases.
- - Products with consistently higher sales and quantity may continue to experience strong customer demand.
+    - Products with consistently higher sales and quantity may continue to experience strong customer demand.
 	- Historical segment-wise sales trends can help estimate future demand from Consumer, Corporate, and Home Office customers.
- - Customer purchasing frequency and order history can be used to identify customers who may become inactive.
+    - Customer purchasing frequency and order history can be used to identify customers who may become inactive.
 	- Historical product sales and quantity data can support future product demand forecasting and inventory planning.
 - **Prescriptive Analysis:**
 	- Improve Customer Retention: Develop customer loyalty programs, personalized offers, and promotional campaigns to encourage one-time customers to make repeat purchases.
