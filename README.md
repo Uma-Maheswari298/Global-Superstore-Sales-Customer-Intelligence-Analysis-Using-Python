@@ -61,6 +61,7 @@ return rates.
   - **Sales & Revenue Analysis:** To analyze overall sales and revenue trends across different years, months, regions, and product             categories.
   - **Regional Performance Analysis:** To evaluate sales and profit performance across different regions, country, and markets to              identify business growth opportunities.
   <img width="902" height="504" alt="image" src="https://github.com/user-attachments/assets/0842f983-e557-4f38-a86e-7df7dc5b05b7" />
+  
  - **Descriptive Analysis:**
    - •	The company generated total sales of 12.64M and total profit of 1.47M from approximately 26K orders.
    - •	Technology is the highest-performing category, contributing 4.7M in sales.
