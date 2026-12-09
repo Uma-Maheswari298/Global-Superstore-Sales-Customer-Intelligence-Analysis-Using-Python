@@ -208,12 +208,12 @@ return rates.
   
 # **Future Scope**
 The project can be further enhanced through the following developments:
-•	Develop machine learning models to forecast future sales and profits.
-•	Build customer segmentation models to identify different customer groups.
-•	Develop customer churn prediction models to identify customers at risk of becoming inactive.
-•	Implement product demand forecasting to improve inventory planning.
-•	Develop return prediction models to identify products with a higher probability of being returned.
-•	Integrate real-time data to monitor business performance continuously.
+- Develop machine learning models to forecast future sales and profits.
+- Build customer segmentation models to identify different customer groups.
+- Develop customer churn prediction models to identify customers at risk of becoming inactive.
+- Implement product demand forecasting to improve inventory planning.
+- Develop return prediction models to identify products with a higher probability of being returned.
+- Integrate real-time data to monitor business performance continuously.
 
 
 
