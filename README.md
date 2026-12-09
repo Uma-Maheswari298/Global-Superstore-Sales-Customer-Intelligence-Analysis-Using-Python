@@ -52,12 +52,43 @@ return rates.
    |Sales_Per_Unit | Sales |  Average sales amount per unit, calculated as Sales / Quantity.|
    |Order_Year | Order Date | Year extracted from the Order Date.|
    |Shipping_Days | Ship Date, Order Date | Number of days taken to ship the order, calculated as Ship Date − Order Date.|
- # **Data Modelling **
+   
+ # **Data Modelling**
  <img width="500" height="387" alt="image" src="https://github.com/user-attachments/assets/a958614f-96ac-4901-b002-c55172a7c123" />
  <img width="566" height="383" alt="image" src="https://github.com/user-attachments/assets/5287f4e2-5122-4d66-a256-e6015bb07cd9" />
+ 
  # **Analysis and Visualizations**
   - **Sales & Revenue Analysis:** To analyze overall sales and revenue trends across different years, months, regions, and product             categories.
   - **Regional Performance Analysis:** To evaluate sales and profit performance across different regions, country, and markets to              identify business growth opportunities.
+  <img width="902" height="504" alt="image" src="https://github.com/user-attachments/assets/0842f983-e557-4f38-a86e-7df7dc5b05b7" />
+  **Descriptive Analysis:**
+•	The company generated total sales of 12.64M and total profit of 1.47M from approximately 26K orders.
+•	Technology is the highest-performing category, contributing 4.7M in sales.
+•	Phones is the leading sub-category, generating approximately 1.7M in sales.
+•	Asia Pacific is the highest-performing market, with approximately 4.0M in sales.
+•	The Caribbean region records the lowest sales among the displayed regions.
+•	The dashboard indicates a YoY sales growth of 51.54%.
+**Diagnostic Analysis:**
+•	Technology generates the highest sales compared with Furniture and Office Supplies, suggesting stronger sales contribution from this category.
+•	Lower sales in regions such as the Caribbean may be associated with differences in customer demand, product availability, market reach, or distribution.
+•	The difference in sales across markets indicates that customer purchasing patterns and market demand may vary geographically.
+•	Comparing sales and profit across markets helps identify whether high sales are also contributing to higher profits.
+•	Monthly sales comparisons help identify periods of higher and lower sales activity.
+**Predictive Analysis:**
+•	The historical monthly sales trend shows variations across different months, with relatively higher sales activity in some later months.
+•	The overall historical sales growth indicates positive sales momentum.
+•	Technology may continue to be an important contributor to overall sales if its historical demand remains strong.
+•	Lower-performing markets may continue to contribute less to total sales unless business strategies are improved.
+•	Historical sales patterns can be used to estimate future sales demand and support inventory planning.
+**Prescriptive Analysis:**
+•	Improve Low-Performing Regions: Develop targeted marketing campaigns and promotional offers in regions with lower sales, especially the Caribbean.
+•	Focus on High-Performing Products: Maintain sufficient inventory of high-demand products such as Phones, Copiers, and other top-selling sub-categories.
+•	Strengthen Market Performance: Focus on improving sales in lower-performing markets such as Africa while maintaining growth in Asia Pacific and Europe.
+•	Improve Profitability: Monitor product pricing, discount levels, and operational expenses to improve the overall profit margin.
+•	Optimize Inventory: Use historical monthly sales trends to plan inventory levels and avoid overstocking or stock shortages.
+•	Improve Sales Strategy: Develop different marketing strategies based on regional demand and product category performance.
+
+
 
 
 
